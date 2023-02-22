@@ -1,0 +1,1 @@
+# Привет! Добро пожаловать в Wiki проекта Animal Shelter Bot
