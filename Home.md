@@ -19,4 +19,13 @@
 
 ### 1. [Техническое задание](Техническое-задание)
 ### 2. [Структура проекта](Структура-проекта)
+### 3. [Описание классов](Описание-классов)
+- [BotStatus](Описание-классов#BotStatus)
+- [ButtonsInlineKeyboard](Описание-классов#ButtonsInlineKeyboard)
+- [ButtonsKeyboard](Описание-классов#ButtonsKeyboard)
+- [TelegramBotConfiguration](Описание-классов#TelegramBotConfiguration)
+- [TelegramBotUpdatesListener](Описание-классов#TelegramBotUpdatesListener)
+- [UpdateService](Описание-классов#UpdateService)
+- [UserCustodian](Описание-классов#UserCustodian)
+- [UserCustodianRepository](Описание-классов#UserCustodianRepository)
 
